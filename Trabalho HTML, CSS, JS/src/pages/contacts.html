@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacs</title>
+
+    <!--link css-->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!--link js-->
+    <script src="../js/submit.js"></script>
+
+    <!--link icon-->
+    <link rel="stylesheet"
+    href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  
+</head>
+<body>
+    <header>
+            <a href="../index.html" class="logo"><img src="../img/logologo.png" alt=""></a>
+            <ul class="navMenu">
+                <li><a href="../index.html">home</a></li>
+                <li><a href="#">contacts</a></li>
+                <li><a href="./products.html">products</a></li>
+                <li><a href="./novidade.html">novidades</a></li>
+            </ul>
+
+            <div class="navIcon">
+                <a href="#"><i class='bx bx-search-alt-2'></i></a>
+                <a href="#"><i class='bx bx-user'></i></a>
+                <a href="#"><i class='bx bx-cart'></i></a>
+            </div>
+    </header>
+    
+    <section class="mainHomeContact">
+        <div class="socialMedia">
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+            <a href="#"><i class='bx bxl-facebook-square'></i></a>
+            
+        </div>
+        <div class="mainTextContact">
+            <p>bridetoberentings@gmail.com</p>
+            <p>(85) 99405-3995</p>
+
+            <div class="appointmentForm">
+                <form action="" method="get" name="form">
+                    <h2>AGENDE SUA CONSULTA</h2>
+                    <label for="name">Nome</label> 
+                    <input type="text" name="name" id="name" placeholder="Fulano"> 
+                    <label for="fone">Telefone</label> 
+                    <input type="tel" name="fone" id="fone" placeholder="(85) 9xxxx-xxxx"> 
+                    <label for="email">Email</label> 
+                    <input type="email" name="email" id="email" placeholder="fulano@gmail.com"> <br>
+                    <input type="submit" class="enviar" onclick="Enviar();" value="Enviar" />
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+
+</body>
+</html>
